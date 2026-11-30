@@ -16,6 +16,7 @@ beszel
 bililive-go
 blinko
 calibre-web
+cangzhou
 certimate
 chinesesubfinder
 chromium
