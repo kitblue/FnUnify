@@ -1,4 +1,3 @@
-## 2026-11-30 聚合更新
-- 应用总数: 407 -> 407
-- 新增 1: hermes-studio
-- 移除 1: hermes
+## 2026-12-01 聚合更新
+- 应用总数: 407 -> 414
+- 新增 7: bombjackgame, com.qweather.widget, github-plus-plus, qdd-document-distributor, qlink2desktop, qyread, restic-backup
