@@ -1,4 +1,4 @@
 ## 2026-12-04 聚合更新
 - 应用总数: 414 -> 414
-- 新增 1: hermes
-- 移除 1: hermes-studio
+- 新增 1: hermes-studio
+- 移除 1: hermes
