@@ -1,3 +1,4 @@
 ## 2026-12-05 聚合更新
 - 应用总数: 414 -> 414
-- 应用集合无变化（仅字段/版本更新）
+- 新增 1: qdocumentdistributor
+- 移除 1: qdd-document-distributor
