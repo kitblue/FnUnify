@@ -1,6 +1,6 @@
 # FnUnify
 
-面向飞牛 fnOS 的第三方应用聚合源与定制版应用商店。聚合 16 个第三方源（含自有子源 kitblue/fnthird），去重后收录 **370** 个应用（默认排除 fnOS 官方商店已收录应用）。
+面向飞牛 fnOS 的第三方应用聚合源与定制版应用商店。聚合 18 个第三方源，并内置原生 manifest / 独立应用条目（原自有子源 `kitblue/fnthird` 已合并入本仓库），去重后收录 **415** 个应用（默认排除 fnOS 官方商店已收录应用）。
 
 ## 这是什么
 
@@ -22,21 +22,43 @@
 - 源地址：`https://raw.githubusercontent.com/kitblue/FnUnify/main/fnpack.json`
 - 触发一次源同步即可加载。
 
-## 聚合源清单（repo_list.txt · 16 个）
+## 聚合源清单（repo_list.txt · 18 个）
 
-`shuangji66/FnDepot`、`RROrg/fn-apps`、`Brian099/FnDepot`、`yuexps/FnDepot`、`cmbya/FnDepot`、`magiccode1412/FnDepot`、`Kasbuky-sudo/FnDepot`、`conversun/fnos-apps`（官方源）、`EWEDLCM/FnDepot`、`kitblue/fnthird`（自有子源）、`tnnevol/fn-os-apps`、`hbestm/FnDepot`、`jiankujidu/Store`、`IMGZCQ/FnDepot`、`MisiteQ/FnDepot`、`moxyis/FnDepot`。
+`shuangji66/FnDepot`、`RROrg/fn-apps`、`Brian099/FnDepot`、`yuexps/FnDepot`、`cmbya/FnDepot`、`magiccode1412/FnDepot`、`Kasbuky-sudo/FnDepot`、`conversun/fnos-apps`（官方源）、`EWEDLCM/FnDepot`、`tnnevol/fn-os-apps`、`hbestm/FnDepot`、`jiankujidu/Store`、`IMGZCQ/FnDepot`、`MisiteQ/FnDepot`、`moxyis/FnDepot`，以及自有项目源 `kitblue/FanControlServerApp`、`kitblue/cloudlink-finder`、`kitblue/onesite`。
+
+> 原自有子源 `kitblue/fnthird` 已合并入本仓库，不再作为独立外部源列出，其 65 条应用条目转为内置条目（见下节）。
+
+## 内置条目（原 fnthird 已合并）
+
+原 `kitblue/fnthird` 子源职责整体并入本仓库，用于承接两类**没有自带源**的飞牛应用，使其仍能被第三方应用商店收录：
+
+| 类型 | 判定 | 落地方式 |
+|---|---|---|
+| 原生 manifest 应用 | 上游项目只有 `manifest`，无 `fnpack.json` | manifest 快照存 `manifests/<owner>-<repo>/manifest.json`，条目本体写入 `builtin_apps.json` |
+| 独立应用索引条目 | 已发布 fpk 但无自带源仓库 | 直接写 `builtin_apps.json`，条目保留 `_src` 指向上游仓库 |
+
+- 内置条目与外部源条目同池去重，`_src` 溯源一律指向上游真实仓库，不改变原仓库本体。
+- 版本更新由 `.github/workflows/builtin-update.yml` 每日检查上游 Release，新版本**追加**到 `releases`，历史版本永久保留。
+- 收录标准：已发布到飞牛 fnOS 第三方应用中心；原生 manifest 项目需有可读取 manifest；独立应用需有完整下载信息（`download_url` / `sha256` / `size`）；项目活跃、非僵尸仓库。
+
+**新增一个无自带源的项目**：
+
+1. 原生 manifest 应用：把上游 manifest 存到 `manifests/<owner>-<repo>/manifest.json`，并在 `builtin_apps.json` 的 `apps` 中加入条目（含 releases 下载信息）。
+2. 独立应用：直接在 `builtin_apps.json` 的 `apps` 中加入完整条目，保留 `_src`。
+3. 提交推送；下次聚合自动并入 `fnpack.json`。
 
 ## 主要能力
 
-- **大规模聚合**：16 个源统一归一化为 FnDepot V2 格式（兼容 V1 与 `apps.json` 包装层）。
+- **大规模聚合**：18 个源 + 内置条目统一归一化为 FnDepot V2 格式（兼容 V1 与 `apps.json` 包装层）。
 - **去重与溯源**：按应用显示名去重并保留数据最完整条目，同名不同源以 `_fork_of` 标记、`_src` 保留多来源。
 - **官方不重复**：默认排除 fnOS 官方商店已收录应用。
-- **独立应用承接**：FanControlServerApp 由聚合源直引，Blue-Mink/FnDepot 独立应用等经自有子源 fnthird 收录。
+- **独立应用承接**：FanControlServerApp 等自有项目由聚合源直引；无自带 `fnpack.json` 的原生 manifest 项目与独立应用，由本仓库内置条目（`builtin_apps.json` + `manifests/`）收录。
 - **全自动发布**：GitHub Actions 每日聚合、构建并发布定制版；上游发新版本自动提醒。
 
 ## 自动化与发版
 
 - **每日流水线**（北京时间）：11:00 聚合源（`aggregate.py`，有变化自动提交）；15:00 构建并发布定制版（`sync_fndepot.py --publish`）。
+- **内置条目更新**（北京时间 08:00）：`check_builtin_updates.py --push` 检查内置条目上游 Release，追加新版本（历史版本保留）。
 - **上游检查**：每日检查上游 Blue-Mink/FnDepot 新版本并创建提醒 Issue。
 - **发版策略**：定制版采用"上游版本 - 1"策略（如 `0.6.6 → 0.6.5`），保证客户端总能验证升级路径；同名 release 已存在时先删后建，幂等发布。
 
@@ -47,11 +69,14 @@
 | `repo_list.txt` | 第三方源清单 |
 | `official_apps.txt` | 官方应用排除清单 |
 | `fnpack.json` | 聚合产物（FnDepot V2 源清单） |
+| `builtin_apps.json` | 内置应用条目（原 fnthird 收录的无自带源项目） |
+| `manifests/` | 内置条目对应的上游原生 manifest 快照 |
 | `assets/app-placeholder.png` | 图标缺失占位图 |
 | `scripts/aggregate.py` | 聚合主脚本 |
 | `scripts/sync_fndepot.py` | 定制版同步/构建/发布脚本 |
 | `scripts/transform_to_v2.py` | V1 → V2 转换器 |
 | `scripts/update_official_apps.py` | 官方排除清单同步 |
+| `scripts/check_builtin_updates.py` | 内置条目上游 Release 更新检查（追加新版本并推送） |
 | `build_work/src/` | 定制版应用包源码（manifest、回调、i18n） |
 | `.github/workflows/` | CI 流水线 |
 

@@ -27,6 +27,8 @@ import urllib.request, urllib.error, concurrent.futures
 
 REPO_LIST = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "repo_list.txt")
 OFFICIAL_LIST = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "official_apps.txt")
+BUILTIN_APPS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "builtin_apps.json")
+BUILTIN_MANIFESTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "manifests")
 OUTPUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fnpack.json")
 SOURCE_HEALTH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "source_health_report.json")
 META_QUALITY = os.path.join(os.path.dirname(os.path.abspath(__file__)), "metadata_quality_report.json")
@@ -637,6 +639,29 @@ def parse_apps_json(txt, src="conversun/fnos-apps"):
         out[an] = entry
     return out
 
+def load_builtin():
+    """本地内置源：原 kitblue/fnthird 子源职责已合并入本仓库。
+
+    承接两类条目（详见 README「内置条目」章节）：
+      1. 原生 manifest 应用：上游项目只有 manifest、没有 fnpack.json —— manifest 快照存 manifests/<owner>-<repo>/manifest.json；
+      2. 独立应用索引条目：无自带源但需被商店收录，条目内保留 _src 指向上游仓库。
+    条目本体统一存 builtin_apps.json（V2 schema，与 fnpack.json 同构），与外部源一起进入去重池。
+    """
+    try:
+        with open(BUILTIN_APPS, encoding="utf-8") as f:
+            txt = f.read()
+    except FileNotFoundError:
+        return {}
+    apps, src_meta = parse_fnpack(txt, "kitblue", "FnUnify", "main")
+    for an, v in apps.items():
+        # 保留条目自带 _src（上游真实溯源）；缺失时归属本源
+        if not v.get("_src"):
+            v["_src"] = "kitblue/FnUnify"
+        v["_src_meta"] = src_meta
+        v["_builtin"] = True
+        v["_branch"] = "main"
+    return apps
+
 def load_source(owner_repo):
     owner, repo = owner_repo.split("/", 1)
     txt, br = try_raw(owner, repo, "fnpack.json")
@@ -905,7 +930,7 @@ PRUNE_EXEMPT = {"Blue-Mink/moo", "kci-lnk/fn-knock-turborepo"}
 # 直引源模式（原样保留）：以下源引入的 app 条目完全保留上游原始信息，
 # 跳过 normalize_entry 的全部信息改写（developer/publisher 兜底、author/distributor 继承、
 # display_name/desc/categories 归一化等），且不强制改写 _src/_upstream 溯源。
-# 覆盖 14 个优质聚合源 + conversun/fnos-apps 官方源；自有子源 kitblue/fnthird 仍按自有逻辑处理。
+# 覆盖 14 个优质聚合源 + conversun/fnos-apps 官方源；原自有子源 kitblue/fnthird 已合并为本仓库内置源（builtin_apps.json），按内置逻辑处理。
 # （kitblue/FanControlServerApp 于 2026-10-17 起直引独立源（fork 自 guan-ry/FanControlServerApp），条目不再经 fnthird 承接。）
 # 2026-10-17 清理：移除零贡献直引源 rockchild2332/fnos-apps-fndepot、Hxido-RXM/FnDepot。
 # 2026-10-17 扩充：新增 hbestm/FnDepot、jiankujidu/Store、IMGZCQ/FnDepot、MisiteQ/FnDepot、moxyis/FnDepot。
@@ -1071,10 +1096,10 @@ def _is_fnos_apps_like(src):
     """fnos-apps 类源判定：官方 conversun/fnos-apps 及其 fork 镜像统一识别（用于去重加权）。
     仅当仓库名恰为 'fnos-apps'（官方仓库或 fork 保留原名）时判定为官方镜像；
     RROrg/fn-apps、rockchild2332/fnos-apps-fndepot 等派生名不算官方镜像，避免整源误排除。
-    排除 kitblue/fnthird：它是 FnUnify 自己的原生 manifest 子源，非官方镜像。"""
+    排除 kitblue/FnUnify（含原 kitblue/fnthird 内置条目）：它是 FnUnify 自己的内置源，非官方镜像。"""
     def _check(p):
         p = str(p or "").lower()
-        if p in ("kitblue/fnthird", "fnthird"):
+        if p in ("kitblue/fnthird", "fnthird", "kitblue/fnunify", "fnunify"):
             return False
         if "/" not in p:
             return False
@@ -1082,7 +1107,7 @@ def _is_fnos_apps_like(src):
     if isinstance(src, (list, tuple, set)):
         parts = [str(x or "").lower() for x in src]
         # 子源豁免：列表里仅含 kitblue 子源 + 普通第三方源时不算官方镜像
-        others = [p for p in parts if p not in ("kitblue/fnthird", "fnthird")]
+        others = [p for p in parts if p not in ("kitblue/fnthird", "fnthird", "kitblue/fnunify", "fnunify")]
         if not others:
             return False
         return any(_check(p) for p in others)
@@ -1231,18 +1256,15 @@ def main():
                     continue
                 entries.append((an, entry))
 
-    # 自家子源兜底：并发拉取可能因 GitHub 限流/抖动漏掉 kitblue/fnthird，
-    # 漏了会导致独立应用（hermes-studio/qwenpaw/deepseek.harness 及直引的 FanControlServerApp 等）被转发源低质条目顶掉。
-    # 顺序重拉一次，保证子源条目一定进入去重池。
-    if not any((e.get("_src") or "").startswith("kitblue/fnthird") for _, e in entries):
-        print("[fallback] kitblue/fnthird 未收录，顺序重拉兜底...")
-        fb = load_source("kitblue/fnthird")
-        print(f"  [fallback] 重拉得到 {len(fb) if fb else 0} 条")
-        if fb:
-            for an, entry in fb.items():
-                if an in ("source_info", "apps", "fndepot.source"):
-                    continue
-                entries.append((an, entry))
+    # 内置源并入：原 kitblue/fnthird 子源已合并入本仓库（builtin_apps.json + manifests/），
+    # 承接无自带 fnpack.json 的原生 manifest 项目与独立应用索引条目，直接进入去重池。
+    builtin = load_builtin()
+    if builtin:
+        for an, entry in builtin.items():
+            if an in ("source_info", "apps", "fndepot.source"):
+                continue
+            entries.append((an, entry))
+        print(f"[builtin] 内置条目并入 {len(builtin)} 条（builtin_apps.json + manifests/）")
 
     print(f"解析成功 {seen_sources}/{len(sources)} 个源, 全量条目 {len(entries)} 个 (未去重)")
 
@@ -1484,7 +1506,7 @@ def main():
         "name": "FnUnify",
         "author": "kitblue",
         "homepage": "https://github.com/kitblue/FnUnify",
-        "description": f"飞牛 fnOS 第三方应用聚合源：聚合 {len(sources)} 个第三方源（含自有子源 kitblue/fnthird，承接独立应用收录），去重后收录 {len(apps_out)} 个应用（默认排除 fnOS 官方商店已收录应用）。",
+        "description": f"飞牛 fnOS 第三方应用聚合源：聚合 {len(sources)} 个第三方源，并内置原生 manifest / 独立应用条目（原 kitblue/fnthird 子源已合并入本仓库，见 builtin_apps.json），去重后收录 {len(apps_out)} 个应用（默认排除 fnOS 官方商店已收录应用）。",
         "source_contrib": {k: v for k, v in top_contrib},
     }
     with open(OUTPUT, "w", encoding="utf-8") as f:

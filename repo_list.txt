@@ -1,3 +1,5 @@
+# FnUnify 第三方聚合源清单
+# 说明：kitblue/fnthird 已合并入本仓库（内置条目见 builtin_apps.json，原生 manifest 见 manifests/），不再作为独立外部源列出。
 shuangji66/FnDepot
 RROrg/fn-apps
 Brian099/FnDepot
@@ -6,7 +8,6 @@ cmbya/FnDepot
 magiccode1412/FnDepot
 Kasbuky-sudo/FnDepot
 conversun/fnos-apps
-kitblue/fnthird
 EWEDLCM/FnDepot
 tnnevol/fn-os-apps
 hbestm/FnDepot
