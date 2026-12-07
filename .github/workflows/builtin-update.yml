@@ -6,7 +6,9 @@ name: Builtin App Update Check
 
 on:
   schedule:
-    - cron: '0 0 * * *'   # 每天 UTC 00:00（北京时间 08:00）
+    - cron: '0 0 * * *'    # 每天 UTC 00:00（北京时间 08:00 早）
+    - cron: '0 4 * * *'    # 每天 UTC 04:00（北京时间 12:00 中）
+    - cron: '0 12 * * *'   # 每天 UTC 12:00（北京时间 20:00 晚）
   workflow_dispatch:
 
 permissions:
