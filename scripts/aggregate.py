@@ -1145,6 +1145,20 @@ def _is_fnos_apps_like(src):
         return any(_check(p) for p in others)
     return _check(src)
 
+def _all_src_fnos_apps_like(src):
+    """严格镜像判定：所有来源都属于 fnos-apps 类时才成立，用于官方应用排除。
+    与 _is_fnos_apps_like 的“任一命中”不同，本函数用于避免同名 fork 连坐：
+    当一个应用由官方镜像源与普通第三方源共同贡献、去重合并后 _src 混有多源时，
+    不应把整组当作官方镜像剔除（如 latte03/fnos-apps 的 rustfs-fnos 导致 RustFS 组被整体删除）。"""
+    if isinstance(src, (list, tuple, set)):
+        parts = [str(x or "").lower() for x in src]
+    else:
+        parts = [str(src or "").lower()]
+    parts = [p for p in parts if p]
+    if not parts:
+        return False
+    return all(_is_fnos_apps_like(p) for p in parts)
+
 def dedup_apps(apps_out):
     """同应用去重：分组键优先 display_name 规范化（兼容 Jellyfin / jellyfin 等写法差异），
     回退 appname；跨源同名但 display_name 不同的条目，按 appname 去 -N 后缀归并（#2）。
@@ -1415,7 +1429,7 @@ def main():
             hit = (a in off_names
                    or _norm_dedup_name(a) in off_names_norm
                    or _norm_dedup_name(e.get("display_name")) in off_displays
-                   or _is_fnos_apps_like(e.get("_src", "")))
+                   or _all_src_fnos_apps_like(e.get("_src", "")))
             if hit:
                 dropped.append(a)
         for a in dropped:

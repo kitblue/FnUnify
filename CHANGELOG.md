@@ -1,12 +1,11 @@
+## 2026-12-07 聚合更新
+- 应用总数: 500 -> 501
+- 新增 1: rustfs
+
 ## 2026-12-07 聚合源扩充：18 → 65（GitHub 搜录 47 个新源）
 - `repo_list.txt`：新增 47 个自带 `fnpack.json` 且 schema 可用的第三方源（含 1 个 175 条目的聚合源、若干单应用源）
 - 剔除镜像与自身来源：`rockchild2332/fnos-apps-fndepot`（conversun/fnos-apps 镜像）、`kitblue/FnUnify`
 - 本地聚合结果：解析成功 65/65 个源，全量条目 921 个，去重后 500 个应用（原 415）
-
-## 2026-12-07 聚合更新
-- 应用总数: 415 -> 500
-- 新增 87: ai-draw-io, aistream, alma, antumi, artex, artexcn, artexpg, beszel-agent, cfbestipd, chipbeat, clamsentinel, cloud-printer, cloudflareip, com.gulugulupao.smartdisk, cover, cowbutler, dlna-renderer, ds-bot, duanju, erm ...
-- 移除 2: fn-octop, rustfs
 
 ## 2026-12-07 内置条目巡检改为早中晚三次
 - `.github/workflows/builtin-update.yml`：schedule 由每日 UTC 00:00 一次改为 UTC 00:00 / 04:00 / 12:00 三次（北京时间 08:00 / 12:00 / 20:00），`workflow_dispatch` 手动触发保留
