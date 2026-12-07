@@ -33,6 +33,38 @@ OUTPUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fnpack.
 SOURCE_HEALTH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "source_health_report.json")
 META_QUALITY = os.path.join(os.path.dirname(os.path.abspath(__file__)), "metadata_quality_report.json")
 CHANGELOG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "CHANGELOG.md")
+CHANGELOG_MAX_BLOCKS = 60  # CHANGELOG 最多保留的段落数（手工段 + 历史聚合段），防止无限增长
+
+
+def split_changelog_blocks(text):
+    """按二级标题切分 CHANGELOG 段落，保持原有顺序"""
+    blocks, cur = [], []
+    for line in text.splitlines():
+        if line.startswith("## "):
+            if cur:
+                blocks.append("\n".join(cur).strip("\n"))
+            cur = [line]
+        else:
+            cur.append(line)
+    if cur:
+        blocks.append("\n".join(cur).strip("\n"))
+    return [b for b in blocks if b.strip()]
+
+
+def write_changelog(new_lines):
+    """本次聚合更新段插入顶部，保留既有历史段落；同日聚合段以新内容替换，不重复堆积"""
+    new_block = "\n".join(new_lines).strip("\n")
+    head = f"## {datetime.date.today().isoformat()} 聚合更新"
+    try:
+        with open(CHANGELOG, encoding="utf-8") as f:
+            old_blocks = split_changelog_blocks(f.read())
+    except Exception:
+        old_blocks = []
+    kept = [b for b in old_blocks if not b.lstrip().startswith(head)]
+    merged = ([new_block] + kept)[:CHANGELOG_MAX_BLOCKS]
+    with open(CHANGELOG, "w", encoding="utf-8") as f:
+        f.write("\n\n".join(merged) + "\n")
+
 RAW = "https://raw.githubusercontent.com"
 API = "https://api.github.com"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
@@ -1495,8 +1527,7 @@ def main():
         if not added and not removed:
             changelog_lines.append("- 应用集合无变化（仅字段/版本更新）")
         try:
-            with open(CHANGELOG, "w", encoding="utf-8") as f:
-                f.write("\n".join(changelog_lines) + "\n")
+            write_changelog(changelog_lines)
         except Exception:
             pass
 
