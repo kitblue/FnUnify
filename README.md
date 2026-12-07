@@ -1,6 +1,6 @@
 # FnUnify
 
-面向飞牛 fnOS 的第三方应用聚合源与定制版应用商店。聚合 18 个第三方源，并内置原生 manifest / 独立应用条目（原自有子源 `kitblue/fnthird` 已合并入本仓库），去重后收录 **415** 个应用（默认排除 fnOS 官方商店已收录应用）。
+面向飞牛 fnOS 的第三方应用聚合源与定制版应用商店。聚合 65 个第三方源，并内置原生 manifest / 独立应用条目（原自有子源 `kitblue/fnthird` 已合并入本仓库），去重后收录 **500** 个应用（默认排除 fnOS 官方商店已收录应用）。
 
 ## 这是什么
 
@@ -22,11 +22,13 @@
 - 源地址：`https://raw.githubusercontent.com/kitblue/FnUnify/main/fnpack.json`
 - 触发一次源同步即可加载。
 
-## 聚合源清单（repo_list.txt · 18 个）
+## 聚合源清单（repo_list.txt · 65 个）
 
 `shuangji66/FnDepot`、`RROrg/fn-apps`、`Brian099/FnDepot`、`yuexps/FnDepot`、`cmbya/FnDepot`、`magiccode1412/FnDepot`、`Kasbuky-sudo/FnDepot`、`conversun/fnos-apps`（官方源）、`EWEDLCM/FnDepot`、`tnnevol/fn-os-apps`、`hbestm/FnDepot`、`jiankujidu/Store`、`IMGZCQ/FnDepot`、`MisiteQ/FnDepot`、`moxyis/FnDepot`，以及自有项目源 `kitblue/FanControlServerApp`、`kitblue/cloudlink-finder`、`kitblue/onesite`。
 
 > 原自有子源 `kitblue/fnthird` 已合并入本仓库，不再作为独立外部源列出，其 65 条应用条目转为内置条目（见下节）。
+
+> 本批（2026-12-07）由 GitHub 全量搜录新增 **47 个源**（原 18 源扩充至 65 源），完整清单以 `repo_list.txt` 为准；聚合后应用数由 415 增至 500。
 
 ## 内置条目（原 fnthird 已合并）
 
