@@ -16,3 +16,4 @@ MisiteQ/FnDepot
 moxyis/FnDepot
 kitblue/FanControlServerApp
 kitblue/cloudlink-finder
+kitblue/onesite
