@@ -1,3 +1,7 @@
+## 2026-12-07 聚合更新
+- 应用总数: 503 -> 503
+- 应用集合无变化（仅字段/版本更新）
+
 ## 2026-12-08 必填字段兜底与去重前显示名校正
 - 新增 `scripts/app_overrides.json` 人工校正表：补齐上游缺 `display_name` 的 10 条条目（`nodejs_v22/v24/v26`、`openlist-beta`、`clouddrive`、`yarr`、`adguard`、`tomato`、`golang`、`ech0`，均来自 `Hxido-RXM/FnDepot`）与同类新增条目 `bunjs`，含准确显示名、中文描述与分类
 - `aggregate.py` 新增 `ensure_required_fields()`：聚合输出前补全 `display_name` / `desc` / `categories`，修复 FnDepot 客户端「缺少必填字段 xxx.display_name」导致的整条拒收
@@ -8,10 +12,6 @@
 ## 2026-12-08 聚合更新
 - 应用总数: 503 -> 503
 - 应用集合无变化（仅字段/版本更新）
-
-## 2026-12-07 聚合更新
-- 应用总数: 500 -> 501
-- 新增 1: rustfs
 
 ## 2026-12-07 聚合源扩充：18 → 65（GitHub 搜录 47 个新源）
 - `repo_list.txt`：新增 47 个自带 `fnpack.json` 且 schema 可用的第三方源（含 1 个 175 条目的聚合源、若干单应用源）
