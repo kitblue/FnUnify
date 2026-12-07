@@ -1108,6 +1108,75 @@ TRIM_FIELDS = ("maintainer", "maintainer_url", "source_repo",
 # icon_url 必填字段兜底：探测补全仍缺失时指向仓库占位图标（assets/app-placeholder.png）
 PLACEHOLDER_ICON = "https://raw.githubusercontent.com/kitblue/FnUnify/main/assets/app-placeholder.png"
 
+# display_name / desc 必填字段兜底：
+# FnDepot 客户端对缺少必填字段的条目整条拒收（报「缺少必填字段 <key>.display_name」），
+# 会导致整源同步数量对不上。部分上游源把应用名只写在 apps 键名上、条目内仅有 releases，
+# 聚合后即为空，需在此补齐；人工校正值统一放在 app_overrides.json。
+APP_OVERRIDES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "app_overrides.json")
+_APP_OVERRIDES = {}
+try:
+    with open(APP_OVERRIDES_FILE, encoding="utf-8") as f:
+        _APP_OVERRIDES = {str(k).lower(): v for k, v in json.load(f).items()
+                          if not str(k).startswith("_") and isinstance(v, dict)}
+except Exception:
+    _APP_OVERRIDES = {}
+
+
+def _beautify_app_name(name):
+    """键名 -> 可读名称：下划线/连字符转空格，逐词首字母大写"""
+    s = re.sub(r"[\-_]+", " ", str(name or "")).strip()
+    s = re.sub(r"\s+", " ", s)
+    return s.title() if s else ""
+
+
+def fallback_display_name(key, entry):
+    """display_name 兜底：下载文件名前缀（保留原始大小写）> 键名美化"""
+    dl = entry.get("download_url") or ""
+    if isinstance(dl, str) and dl:
+        base = re.sub(r"\.(fpk|zip)$", "", dl.rsplit("/", 1)[-1], flags=re.I)
+        base = re.sub(r"[-_]v?\d[\w.\-]*$", "", base)  # 去掉版本号后缀
+        base = base.strip("-_ ")
+        if base and not re.fullmatch(r"[\d.\-_]+", base):
+            return base
+    return _beautify_app_name(entry.get("appname") or key)
+
+
+def _src_owner_of(entry):
+    src = entry.get("_src") or ""
+    if isinstance(src, list):
+        src = src[0] if src else ""
+    return str(src).split("/", 1)[0] or "第三方源"
+
+
+def ensure_required_fields(apps_out):
+    """补全 FnDepot 客户端校验必填字段（display_name / desc / categories），返回补全统计"""
+    stats = {"display_name": [], "desc": [], "categories": []}
+    for key, e in apps_out.items():
+        ov = _APP_OVERRIDES.get(str(key).lower()) or {}
+        if not str(e.get("display_name") or "").strip():
+            e["display_name"] = (ov.get("display_name") or fallback_display_name(key, e)
+                                 or _beautify_app_name(key) or str(key))
+            stats["display_name"].append(key)
+        if not str(e.get("desc") or "").strip():
+            e["desc"] = ov.get("desc") or f"{e['display_name']}（第三方应用，来源 {_src_owner_of(e)}）"
+            stats["desc"].append(key)
+        # 人工校正分类：仅在覆盖表显式给出时生效（避免默认「系统工具」兜底掩盖真实分类）
+        if ov.get("categories"):
+            cats = ov["categories"]
+            if isinstance(cats, str):
+                cats = [cats]
+            fixed = legalize_categories(map_labels_to_categories(cats))
+            if fixed:
+                e["categories"] = fixed
+                stats["categories"].append(key)
+        if ov.get("icon_url") and e.get("icon_url") in ("", None, PLACEHOLDER_ICON):
+            e["icon_url"] = ov["icon_url"]
+    if stats["display_name"] or stats["desc"]:
+        print(f"[required] 补全必填字段: display_name {len(stats['display_name'])} 个"
+              f"({', '.join(stats['display_name'][:10])}{' ...' if len(stats['display_name']) > 10 else ''}), "
+              f"desc {len(stats['desc'])} 个")
+    return stats
+
 def trim_entry(e):
     """精简单个条目：删除已由 download_url/arch_diff 承载的冗余字段"""
     for k in TRIM_FIELDS:
@@ -1158,6 +1227,35 @@ def _all_src_fnos_apps_like(src):
     if not parts:
         return False
     return all(_is_fnos_apps_like(p) for p in parts)
+
+def apply_name_overrides(apps):
+    """去重前强制校正上游错误的应用显示名。
+
+    覆盖表中标记 force_display_name 的条目，无论上游是否有值都直接改写 display_name。
+    用于上游把 A 应用的 display_name 误写成 B 应用名、导致去重逻辑把两个不同应用合并的场景
+    （如 aaiuh/fnos-apps 的 octop-native 写成 Octop，与独立的 octop 被归并成一条）。
+    返回被校正的键列表。
+    """
+    fixed = []
+    for key, e in apps.items():
+        if not isinstance(e, dict):
+            continue
+        ov = _APP_OVERRIDES.get(str(key).lower()) or _APP_OVERRIDES.get(str(e.get("appname") or "").lower()) or {}
+        if not ov.get("force_display_name"):
+            continue
+        want = str(ov.get("display_name") or "").strip()
+        if not want:
+            continue
+        if str(e.get("display_name") or "").strip() != want:
+            e["display_name"] = want
+            fixed.append(str(key))
+        # 强制校正同时应用人工给出的描述与分类，避免上游占位文本残留
+        if str(ov.get("desc") or "").strip():
+            e["desc"] = ov["desc"]
+        if isinstance(ov.get("categories"), list) and ov["categories"]:
+            e["categories"] = list(ov["categories"])
+    return sorted(set(fixed))
+
 
 def dedup_apps(apps_out):
     """同应用去重：分组键优先 display_name 规范化（兼容 Jellyfin / jellyfin 等写法差异），
@@ -1388,6 +1486,9 @@ def main():
 
     # 同名同包名去重：保留数据最完整的那个，其他标记为 fork 并保留 _fork_of 溯源
     n_before_dedup = len(apps_out)
+    forced_names = apply_name_overrides(apps_out)
+    if forced_names:
+        print(f"去重前强制校正显示名: {len(forced_names)} 个 ({', '.join(forced_names)})")
     apps_out = dedup_apps(apps_out)
     # 去重后映射表兜底：winner 可能来自 appname 与映射表键不一致的源条目（如 adguardhome vs adguard），
     # 按最终 key/appname 再查一次 github_projects.json 补全 developer/publisher（#9）
@@ -1472,6 +1573,9 @@ def main():
                     apps_out[k]["size"] = sz
         got = sum(1 for k, _ in missing_sizes if apps_out[k].get("size"))
         print(f"size 探测补全 {got}/{len(missing_sizes)} 个")
+
+    # 输出前补全客户端校验必填字段（display_name / desc），防止上游残缺条目被整条拒收
+    required_stats = ensure_required_fields(apps_out)
 
     # 输出前统一清理内部字段（_src 为溯源字段保留；_src_meta/_orig/_branch/_direct 已用完）
     # 并构造 V2 releases 结构、精简冗余字段，将 fnpack.json 控制在 jsDelivr 1024KB 限制内

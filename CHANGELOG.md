@@ -1,3 +1,14 @@
+## 2026-12-08 必填字段兜底与去重前显示名校正
+- 新增 `scripts/app_overrides.json` 人工校正表：补齐上游缺 `display_name` 的 10 条条目（`nodejs_v22/v24/v26`、`openlist-beta`、`clouddrive`、`yarr`、`adguard`、`tomato`、`golang`、`ech0`，均来自 `Hxido-RXM/FnDepot`）与同类新增条目 `bunjs`，含准确显示名、中文描述与分类
+- `aggregate.py` 新增 `ensure_required_fields()`：聚合输出前补全 `display_name` / `desc` / `categories`，修复 FnDepot 客户端「缺少必填字段 xxx.display_name」导致的整条拒收
+- `aggregate.py` 新增 `apply_name_overrides()`：去重前按 `force_display_name` 强制校正上游错误显示名，修复 `aaiuh/fnos-apps` 把 `octop-native` 写成 `Octop`、导致「Octop 本地版」与 `octop` 误合并而消失的问题
+- 本地聚合结果：503 个应用，`display_name` / `desc` / `version` / `download_url` / `icon_url` / `categories` 覆盖率均 100%
+- 单元测试：`scripts/tests/test_required_fields.py`、`scripts/tests/test_name_override_dedup.py`
+
+## 2026-12-08 聚合更新
+- 应用总数: 503 -> 503
+- 应用集合无变化（仅字段/版本更新）
+
 ## 2026-12-07 聚合更新
 - 应用总数: 500 -> 501
 - 新增 1: rustfs

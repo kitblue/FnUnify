@@ -1,0 +1,65 @@
+{
+  "_comment": "人工校正表：上游源条目缺失或明显不准确的字段在此覆盖。ensure_required_fields() 在输出前补空值；apply_name_overrides() 在去重前按 force_display_name=true 强制改写显示名（用于上游显示名写错导致不同应用被误合并的场景）。键为 appname(小写)，支持 display_name / desc / categories / icon_url / force_display_name。",
+  "bunjs": {
+    "display_name": "Bun",
+    "desc": "Bun 高性能 JavaScript/TypeScript 运行时与一体化工具箱，内置打包器、测试运行器与包管理器，供依赖 Bun 的第三方 fnOS 应用使用。",
+    "categories": ["编程开发"],
+    "force_display_name": true
+  },
+  "octop-native": {
+    "display_name": "Octop 本地版",
+    "desc": "腾讯开源的多用户多智能体 AI 助手平台（fnOS 原生安装版），支持 Web 控制台、CLI、IM 渠道与定时任务，数据全部本地存储。<br/><br/><strong>安装后使用：</strong><br/>请等到应用中心显示「运行中」再点「打开」，或访问 http://设备IP:8089，用安装向导里设置的用户名或邮箱登录。<br/>忘记密码时打开飞牛「文件管理」，进入应用共享里的 Octop 数据目录，查看 octop-login.txt（仅备份安装或应用「设置」改密；网页改密后不会自动更新）；也可在应用「设置」中改密。<br/><br/><strong>命令行管理：</strong><br/>支持官方 octop CLI（octop provider list / agent list / user list / skills / backup 等，详见 octop --help）。<br/><br/><strong>首次登录后：</strong><br/>请在控制台「设置 → 模型」配置 API Key，并按需配置 IM 渠道、远程桌面、浏览器等。<br/><br/>注意：本地版直接运行在飞牛主机上，安装前会自动关联安装「Python 3.12」开发工具。",
+    "categories": ["AI赋能", "系统工具"],
+    "force_display_name": true
+  },
+  "nodejs_v22": {
+    "display_name": "Node.js v22",
+    "desc": "Node.js v22 LTS 运行时环境，供依赖 Node 的第三方 fnOS 应用调用。",
+    "categories": ["编程开发"]
+  },
+  "nodejs_v24": {
+    "display_name": "Node.js v24",
+    "desc": "Node.js v24 运行时环境，供依赖 Node 的第三方 fnOS 应用调用。",
+    "categories": ["编程开发"]
+  },
+  "nodejs_v26": {
+    "display_name": "Node.js v26",
+    "desc": "Node.js v26 运行时环境，供依赖 Node 的第三方 fnOS 应用调用。",
+    "categories": ["编程开发"]
+  },
+  "golang": {
+    "display_name": "Go",
+    "desc": "Go 语言运行时环境，供依赖 Go 工具链的第三方 fnOS 应用使用。",
+    "categories": ["编程开发"]
+  },
+  "openlist-beta": {
+    "display_name": "OpenList Beta",
+    "desc": "OpenList 文件列表程序测试版，可聚合多种存储并对外提供网页浏览与 WebDAV 访问。",
+    "categories": ["系统工具"]
+  },
+  "clouddrive": {
+    "display_name": "CloudDrive",
+    "desc": "CloudDrive 云盘挂载工具，将常见网盘挂载为本地目录，供 fnOS 内的应用直接访问。",
+    "categories": ["系统工具"]
+  },
+  "yarr": {
+    "display_name": "Yarr",
+    "desc": "Yarr 自托管 RSS 阅读器，订阅并阅读网站更新。",
+    "categories": ["影音娱乐"]
+  },
+  "adguard": {
+    "display_name": "AdGuard Home",
+    "desc": "AdGuard Home DNS 广告拦截服务，在局域网侧过滤广告与跟踪域名。",
+    "categories": ["系统工具"]
+  },
+  "tomato": {
+    "display_name": "Tomato",
+    "desc": "Tomato 番茄小说下载器，按链接抓取章节内容并导出为电子书文件。",
+    "categories": ["影音娱乐"]
+  },
+  "ech0": {
+    "display_name": "Ech0",
+    "desc": "Ech0 自托管轻量内容发布平台，用于快速发布短文、图片与链接。",
+    "categories": ["生活服务"]
+  }
+}
