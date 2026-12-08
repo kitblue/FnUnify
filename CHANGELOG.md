@@ -1,3 +1,7 @@
+## 2026-12-08 聚合更新
+- 应用总数: 503 -> 503
+- 应用集合无变化（仅字段/版本更新）
+
 ## 2026-12-07 聚合更新
 - 应用总数: 503 -> 503
 - 应用集合无变化（仅字段/版本更新）
@@ -8,10 +12,6 @@
 - `aggregate.py` 新增 `apply_name_overrides()`：去重前按 `force_display_name` 强制校正上游错误显示名，修复 `aaiuh/fnos-apps` 把 `octop-native` 写成 `Octop`、导致「Octop 本地版」与 `octop` 误合并而消失的问题
 - 本地聚合结果：503 个应用，`display_name` / `desc` / `version` / `download_url` / `icon_url` / `categories` 覆盖率均 100%
 - 单元测试：`scripts/tests/test_required_fields.py`、`scripts/tests/test_name_override_dedup.py`
-
-## 2026-12-08 聚合更新
-- 应用总数: 503 -> 503
-- 应用集合无变化（仅字段/版本更新）
 
 ## 2026-12-07 聚合源扩充：18 → 65（GitHub 搜录 47 个新源）
 - `repo_list.txt`：新增 47 个自带 `fnpack.json` 且 schema 可用的第三方源（含 1 个 175 条目的聚合源、若干单应用源）
