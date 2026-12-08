@@ -1,7 +1,7 @@
 ## 2026-12-08 聚合更新
-- 应用总数: 503 -> 501
-- 新增 2: agenthub, cola-memo
-- 移除 4: antumi, octop-native, t3code, varin
+- 应用总数: 501 -> 502
+- 新增 2: meowtv, octop-native
+- 移除 1: meow
 
 ## 2026-12-07 聚合更新
 - 应用总数: 503 -> 503
