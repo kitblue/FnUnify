@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10 01:09:22",
+  "checked_at": "2026-12-11 03:57:09",
   "total": 65,
   "reachable": 65,
   "unreachable": 0,
@@ -12,9 +12,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-11-30T09:12:18Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "Brian099/FnDepot",
@@ -24,9 +24,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-10T10:30:59Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "Brian099/fn_fpk_packages",
@@ -36,9 +36,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-10T10:30:11Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "CrRinko/FnDepot",
@@ -48,9 +48,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-11-05T10:17:42Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "EWEDLCM/FnDepot",
@@ -60,9 +60,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-10T06:10:24Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "Hxido-RXM/FnDepot",
@@ -72,9 +72,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-11-30T14:57:17Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "IMGZCQ/FnDepot",
@@ -84,9 +84,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-10T07:56:05Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "Jadeiin/FnDepot",
@@ -96,9 +96,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-07T06:44:16Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "JaxSupero/FnDepot",
@@ -108,9 +108,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-10T16:00:38Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "Kasbuky-sudo/FnDepot",
@@ -120,9 +120,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-11-06T00:56:56Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "LynnLin-beep/FnDepot",
@@ -132,9 +132,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-10T12:18:52Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "Mike-hd123/FnDepot",
@@ -144,9 +144,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-07T07:38:05Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "MisiteQ/FnDepot",
@@ -156,9 +156,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-09T08:32:59Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "MisiteQ/fnmonitor",
@@ -168,9 +168,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-09T08:30:01Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "MisiteQ/qdassistant",
@@ -180,9 +180,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-10-16T17:50:28Z",
+      "archived": true,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "RROrg/fn-apps",
@@ -192,9 +192,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-05T19:46:15Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "SymonChu/hermes-fnos",
@@ -206,7 +206,7 @@
       "structure_note": "ok",
       "pushed_at": null,
       "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "checked_at": "2026-12-11 03:57:10"
     },
     {
       "owner/repo": "Wyf841015/FnDepot",
@@ -216,9 +216,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-11-14T02:21:52Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "YGQ8988/Aellus",
@@ -230,7 +230,7 @@
       "structure_note": "ok",
       "pushed_at": null,
       "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "checked_at": "2026-12-11 03:57:10"
     },
     {
       "owner/repo": "Zyc009234/x.erp",
@@ -242,7 +242,7 @@
       "structure_note": "ok",
       "pushed_at": null,
       "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "checked_at": "2026-12-11 03:57:10"
     },
     {
       "owner/repo": "aaiuh/fnos-apps",
@@ -252,9 +252,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-10T13:48:12Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "aaiuh/hindsight-fnos",
@@ -264,9 +264,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-08T15:22:50Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "alexwcy123/FnDepot",
@@ -276,9 +276,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-10T07:24:20Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "bekafka/FnDepot",
@@ -288,9 +288,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-10T22:41:47Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "chens-hi/FnDepot",
@@ -300,9 +300,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-11-28T12:50:31Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "cmbya/FnDepot",
@@ -312,9 +312,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-10T16:48:12Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "conversun/fnos-apps",
@@ -324,9 +324,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-10T08:10:49Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "desstg/XLerp",
@@ -336,9 +336,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-09T06:37:25Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "frankluise5220/FnDepot",
@@ -348,9 +348,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-10T04:20:09Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "gulugulupao/FnDepot",
@@ -360,9 +360,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-08T14:57:46Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "hbestm/FnDepot",
@@ -372,9 +372,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-11-14T00:11:52Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "j353719624/fnos-depot",
@@ -384,9 +384,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-10-26T22:35:25Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "jiaaom/FnDepot",
@@ -396,9 +396,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-02T05:37:39Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "jiankujidu/Store",
@@ -408,9 +408,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-05T01:17:09Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "kitblue/FanControlServerApp",
@@ -420,9 +420,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-10-19T17:44:15Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "kitblue/cloudlink-finder",
@@ -432,9 +432,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-10-17T20:25:00Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "kitblue/onesite",
@@ -444,9 +444,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-07T14:45:10Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "latte03/fnos-apps",
@@ -456,9 +456,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-10T18:15:27Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "leaf8384/fnos-dlna-renderer",
@@ -468,9 +468,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-11-15T03:43:28Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "lianhua/FnDepot",
@@ -480,9 +480,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-06T23:52:42Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "liweisi07/fn-apps",
@@ -492,9 +492,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-10T08:04:03Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "lqyiwwx/feiniu-subtitles-tool",
@@ -504,9 +504,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-08T12:39:11Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "luodaoyi/FnDepot",
@@ -516,9 +516,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-08-11T02:55:21Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "magiccode1412/FnDepot",
@@ -528,9 +528,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-10-12T12:05:39Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "maglcal/fnmedia-dl",
@@ -540,9 +540,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-11T03:03:54Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "melchior-voidwolf/ofterm",
@@ -552,9 +552,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-11-11T10:32:19Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "mingk326/FnDepot",
@@ -564,9 +564,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-10T00:14:25Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "moxyis/FnDepot",
@@ -576,9 +576,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-08T17:52:42Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "pigstrong9/IMI-LAN",
@@ -588,9 +588,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-10T08:42:59Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "shuangji66/FnDepot",
@@ -600,9 +600,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-11T03:26:25Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "sinoquan/FnDepot",
@@ -612,9 +612,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-10T15:00:08Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "slepoh/FnDepot",
@@ -624,9 +624,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-09-08T04:35:13Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "st1341815/EasyNVR-RecordAlert",
@@ -638,7 +638,7 @@
       "structure_note": "ok",
       "pushed_at": null,
       "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "checked_at": "2026-12-11 03:57:10"
     },
     {
       "owner/repo": "tnnevol/fn-os-apps",
@@ -648,9 +648,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-11-20T10:26:57Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "tzi-shue/FnDepot",
@@ -660,9 +660,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-11-30T08:37:18Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:10"
     },
     {
       "owner/repo": "upchr/FnDepot",
@@ -672,9 +672,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-11T02:18:17Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "wangbujiangwude/fndepot-source",
@@ -684,9 +684,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-02T17:44:22Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "xfengyin/FnDepot",
@@ -696,9 +696,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-11-10T06:11:49Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:10"
     },
     {
       "owner/repo": "yoqie/FFFFFFFFNNNN",
@@ -708,9 +708,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-11T03:18:52Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "yuexps/FnDepot",
@@ -720,9 +720,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-07T09:20:30Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "yunchui/fnos-source",
@@ -732,9 +732,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-10T07:01:29Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "zcc050/FnDepot",
@@ -744,9 +744,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-12-10T14:30:07Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "zunney/FnDepot",
@@ -756,9 +756,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-10-24T11:37:34Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "zyp1690/FnDepot",
@@ -768,9 +768,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "pushed_at": "2026-11-27T04:03:53Z",
+      "archived": false,
+      "checked_at": "2026-12-11 03:57:09"
     },
     {
       "owner/repo": "zyp1690/ysplive",
@@ -782,7 +782,7 @@
       "structure_note": "ok",
       "pushed_at": null,
       "archived": null,
-      "checked_at": "2026-12-10 01:09:22"
+      "checked_at": "2026-12-11 03:57:10"
     }
   ]
 }
