@@ -160,6 +160,7 @@ sabnzbd
 sakurafrp
 seafile
 seerr
+sitewatcher
 siyuan
 smartdns
 sonarr
