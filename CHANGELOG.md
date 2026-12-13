@@ -1,6 +1,6 @@
 ## 2026-12-13 聚合更新
-- 应用总数: 504 -> 499
-- 移除 5: adguard, clouddrive, mercury, trim.docs.wps.universal, trim.openclaw
+- 应用总数: 499 -> 498
+- 移除 1: octop-native
 
 ## 2026-12-12 聚合更新
 - 应用总数: 504 -> 504
