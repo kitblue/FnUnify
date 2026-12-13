@@ -1,6 +1,6 @@
 ## 2026-12-13 聚合更新
-- 应用总数: 504 -> 504
-- 应用集合无变化（仅字段/版本更新）
+- 应用总数: 504 -> 499
+- 移除 5: adguard, clouddrive, mercury, trim.docs.wps.universal, trim.openclaw
 
 ## 2026-12-12 聚合更新
 - 应用总数: 504 -> 504
