@@ -168,6 +168,7 @@ songloft
 stirling-pdf
 sub-store
 suggestarr
+suiyan-ledger
 sun-panel
 sunshine
 surface-battery
