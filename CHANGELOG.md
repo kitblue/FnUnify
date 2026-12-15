@@ -1,6 +1,6 @@
 ## 2026-12-15 聚合更新
-- 应用总数: 501 -> 497
-- 移除 4: fnmedia-ext, hindsight, octop-native, opc-agent
+- 应用总数: 497 -> 501
+- 新增 4: fnmedia-ext, hindsight, octop-native, zram-manager
 
 ## 2026-12-14 聚合更新
 - 应用总数: 500 -> 501
