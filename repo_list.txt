@@ -36,7 +36,7 @@ lianhua/FnDepot
 yunchui/fnos-source
 BearHero520/FnDepot
 CrRinko/FnDepot
-j353719624/fnos-depot
+# j353719624/fnos-depot  # pruned 2026-12-16 (unreachable x3)
 Mike-hd123/FnDepot
 wangbujiangwude/fndepot-source
 yoqie/FFFFFFFFNNNN
