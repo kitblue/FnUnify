@@ -1,7 +1,6 @@
 ## 2026-12-22 聚合更新
-- 应用总数: 502 -> 501
-- 新增 1: chrome-for-testing
-- 移除 2: chrome-for-testing-yuexps, octop-native
+- 应用总数: 501 -> 502
+- 新增 1: octop-native
 
 ## 2026-12-21 聚合更新
 - 应用总数: 502 -> 502
