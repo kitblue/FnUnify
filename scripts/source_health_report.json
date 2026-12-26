@@ -1,452 +1,20 @@
 {
-  "checked_at": "2026-12-25 17:25:21",
+  "checked_at": "2026-12-26 16:41:44",
   "total": 64,
-  "reachable": 28,
-  "unreachable": 36,
+  "reachable": 64,
+  "unreachable": 0,
   "sources": [
-    {
-      "owner/repo": "CrRinko/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-11-05T10:17:42Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
-    },
-    {
-      "owner/repo": "IMGZCQ/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-25T00:58:51Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:21"
-    },
-    {
-      "owner/repo": "Jadeiin/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-20T16:11:08Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
-    },
-    {
-      "owner/repo": "Mike-hd123/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-25T15:44:49Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
-    },
-    {
-      "owner/repo": "MisiteQ/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-24T08:38:37Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:21"
-    },
-    {
-      "owner/repo": "MisiteQ/qdassistant",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-10-16T17:50:28Z",
-      "archived": true,
-      "checked_at": "2026-12-25 17:25:23"
-    },
-    {
-      "owner/repo": "SymonChu/hermes-fnos",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-09-05T12:48:41Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:23"
-    },
-    {
-      "owner/repo": "Wyf841015/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-11-14T02:21:52Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
-    },
-    {
-      "owner/repo": "YGQ8988/Aellus",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-04T14:19:32Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:23"
-    },
-    {
-      "owner/repo": "Zyc009234/x.erp",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-25T05:50:24Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:23"
-    },
-    {
-      "owner/repo": "alexwcy123/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-24T22:34:07Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
-    },
-    {
-      "owner/repo": "bekafka/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-25T06:03:18Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
-    },
-    {
-      "owner/repo": "frankluise5220/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-25T09:35:34Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:23"
-    },
-    {
-      "owner/repo": "gulugulupao/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-23T16:45:34Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
-    },
-    {
-      "owner/repo": "hbestm/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-11-14T00:11:52Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:21"
-    },
-    {
-      "owner/repo": "jiaaom/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-02T05:37:39Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
-    },
-    {
-      "owner/repo": "kitblue/FanControlServerApp",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-10-19T17:44:15Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:21"
-    },
-    {
-      "owner/repo": "kitblue/cloudlink-finder",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-10-17T20:25:00Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
-    },
-    {
-      "owner/repo": "kitblue/onesite",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-07T14:45:10Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
-    },
-    {
-      "owner/repo": "leaf8384/fnos-dlna-renderer",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-11-15T03:43:28Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:23"
-    },
-    {
-      "owner/repo": "liweisi07/fn-apps",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-10T08:04:03Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
-    },
-    {
-      "owner/repo": "lqyiwwx/feiniu-subtitles-tool",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-08T12:39:11Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:23"
-    },
-    {
-      "owner/repo": "luodaoyi/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-08-11T02:55:21Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:23"
-    },
-    {
-      "owner/repo": "maglcal/fnmedia-dl",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-11T05:44:28Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:23"
-    },
-    {
-      "owner/repo": "melchior-voidwolf/ofterm",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-11T10:12:17Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:23"
-    },
-    {
-      "owner/repo": "mingk326/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-25T16:55:37Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
-    },
-    {
-      "owner/repo": "slepoh/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-13T14:25:51Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
-    },
-    {
-      "owner/repo": "st1341815/EasyNVR-RecordAlert",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-16T11:52:57Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:23"
-    },
-    {
-      "owner/repo": "upchr/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-25T10:17:36Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
-    },
-    {
-      "owner/repo": "wangbujiangwude/fndepot-source",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-24T09:12:06Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
-    },
-    {
-      "owner/repo": "xfengyin/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-11-10T06:11:49Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:23"
-    },
-    {
-      "owner/repo": "yoqie/FFFFFFFFNNNN",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-25T10:17:05Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
-    },
-    {
-      "owner/repo": "yuexps/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-25T15:37:53Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:21"
-    },
-    {
-      "owner/repo": "zcc050/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-12-25T08:28:07Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
-    },
-    {
-      "owner/repo": "zunney/FnDepot",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": "2026-10-24T11:37:34Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
-    },
-    {
-      "owner/repo": "zyp1690/ysplive",
-      "reachable": false,
-      "http_status": 503,
-      "probe_path": null,
-      "reason": "HTTP 503",
-      "structure_ok": null,
-      "structure_note": "",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-25 17:25:23"
-    },
     {
       "owner/repo": "BearHero520/FnDepot",
       "reachable": true,
       "http_status": 200,
       "probe_path": "main/fnpack.json",
       "reason": "",
-      "structure_ok": false,
-      "structure_note": "GET 拉取内容失败",
+      "structure_ok": true,
+      "structure_note": "ok",
       "pushed_at": "2026-12-15T10:04:22Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
+      "checked_at": "2026-12-26 16:41:44"
     },
     {
       "owner/repo": "Brian099/FnDepot",
@@ -458,7 +26,7 @@
       "structure_note": "ok",
       "pushed_at": "2026-12-21T05:37:46Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:21"
+      "checked_at": "2026-12-26 16:41:44"
     },
     {
       "owner/repo": "Brian099/fn_fpk_packages",
@@ -466,11 +34,23 @@
       "http_status": 200,
       "probe_path": "main/fnpack.json",
       "reason": "",
-      "structure_ok": false,
-      "structure_note": "GET 拉取内容失败",
+      "structure_ok": true,
+      "structure_note": "ok",
       "pushed_at": "2026-12-21T05:35:34Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
+      "checked_at": "2026-12-26 16:41:44"
+    },
+    {
+      "owner/repo": "CrRinko/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-11-05T10:17:42Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:44"
     },
     {
       "owner/repo": "EWEDLCM/FnDepot",
@@ -482,7 +62,7 @@
       "structure_note": "ok",
       "pushed_at": "2026-12-24T21:08:31Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:21"
+      "checked_at": "2026-12-26 16:41:44"
     },
     {
       "owner/repo": "Hxido-RXM/FnDepot",
@@ -494,7 +74,31 @@
       "structure_note": "ok",
       "pushed_at": "2026-12-12T18:30:24Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
+      "checked_at": "2026-12-26 16:41:44"
+    },
+    {
+      "owner/repo": "IMGZCQ/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-26T16:00:34Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:44"
+    },
+    {
+      "owner/repo": "Jadeiin/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-20T16:11:08Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:44"
     },
     {
       "owner/repo": "JaxSupero/FnDepot",
@@ -504,9 +108,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-25 17:25:22"
+      "pushed_at": "2026-12-26T14:28:10Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:44"
     },
     {
       "owner/repo": "Kasbuky-sudo/FnDepot",
@@ -514,11 +118,11 @@
       "http_status": 200,
       "probe_path": "main/fnpack.json",
       "reason": "",
-      "structure_ok": false,
-      "structure_note": "GET 拉取内容失败",
+      "structure_ok": true,
+      "structure_note": "ok",
       "pushed_at": "2026-12-12T17:41:33Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:21"
+      "checked_at": "2026-12-26 16:41:44"
     },
     {
       "owner/repo": "LynnLin-beep/FnDepot",
@@ -526,11 +130,35 @@
       "http_status": 200,
       "probe_path": "main/fnpack.json",
       "reason": "",
-      "structure_ok": false,
-      "structure_note": "GET 拉取内容失败",
+      "structure_ok": true,
+      "structure_note": "ok",
       "pushed_at": "2026-12-21T23:40:21Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:23"
+      "checked_at": "2026-12-26 16:41:45"
+    },
+    {
+      "owner/repo": "Mike-hd123/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-26T12:56:03Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:44"
+    },
+    {
+      "owner/repo": "MisiteQ/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-24T08:38:37Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:44"
     },
     {
       "owner/repo": "MisiteQ/fnmonitor",
@@ -540,9 +168,21 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": "2026-12-24T08:37:40Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:23"
+      "pushed_at": null,
+      "archived": null,
+      "checked_at": "2026-12-26 16:41:45"
+    },
+    {
+      "owner/repo": "MisiteQ/qdassistant",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-10-16T17:50:28Z",
+      "archived": true,
+      "checked_at": "2026-12-26 16:41:45"
     },
     {
       "owner/repo": "RROrg/fn-apps",
@@ -554,7 +194,55 @@
       "structure_note": "ok",
       "pushed_at": "2026-12-15T09:20:51Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:21"
+      "checked_at": "2026-12-26 16:41:44"
+    },
+    {
+      "owner/repo": "SymonChu/hermes-fnos",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": null,
+      "archived": null,
+      "checked_at": "2026-12-26 16:41:45"
+    },
+    {
+      "owner/repo": "Wyf841015/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-11-14T02:21:52Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:44"
+    },
+    {
+      "owner/repo": "YGQ8988/Aellus",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-04T14:19:32Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:45"
+    },
+    {
+      "owner/repo": "Zyc009234/x.erp",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": null,
+      "archived": null,
+      "checked_at": "2026-12-26 16:41:45"
     },
     {
       "owner/repo": "aaiuh/fnos-apps",
@@ -562,11 +250,11 @@
       "http_status": 200,
       "probe_path": "main/fnpack.json",
       "reason": "",
-      "structure_ok": false,
-      "structure_note": "GET 拉取内容失败",
-      "pushed_at": "2026-12-25T13:21:21Z",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-26T05:11:37Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
+      "checked_at": "2026-12-26 16:41:44"
     },
     {
       "owner/repo": "aaiuh/hindsight-fnos",
@@ -576,9 +264,33 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-25 17:25:22"
+      "pushed_at": "2026-12-20T21:06:30Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:45"
+    },
+    {
+      "owner/repo": "alexwcy123/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-24T22:34:07Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:45"
+    },
+    {
+      "owner/repo": "bekafka/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-26T13:04:20Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:44"
     },
     {
       "owner/repo": "chens-hi/FnDepot",
@@ -590,7 +302,7 @@
       "structure_note": "ok",
       "pushed_at": "2026-11-28T12:50:31Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
+      "checked_at": "2026-12-26 16:41:45"
     },
     {
       "owner/repo": "cmbya/FnDepot",
@@ -600,9 +312,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": "2026-12-25T08:55:49Z",
+      "pushed_at": "2026-12-25T19:49:05Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:21"
+      "checked_at": "2026-12-26 16:41:44"
     },
     {
       "owner/repo": "conversun/fnos-apps",
@@ -612,9 +324,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": "2026-12-25T08:05:51Z",
+      "pushed_at": "2026-12-26T08:07:30Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:21"
+      "checked_at": "2026-12-26 16:41:44"
     },
     {
       "owner/repo": "desstg/XLerp",
@@ -624,9 +336,57 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": "2026-12-09T06:37:25Z",
+      "pushed_at": "2026-12-26T05:24:53Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:23"
+      "checked_at": "2026-12-26 16:41:45"
+    },
+    {
+      "owner/repo": "frankluise5220/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-25T09:35:34Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:45"
+    },
+    {
+      "owner/repo": "gulugulupao/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-23T16:45:34Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:44"
+    },
+    {
+      "owner/repo": "hbestm/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-11-14T00:11:52Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:44"
+    },
+    {
+      "owner/repo": "jiaaom/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-02T05:37:39Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:44"
     },
     {
       "owner/repo": "jiankujidu/Store",
@@ -638,7 +398,43 @@
       "structure_note": "ok",
       "pushed_at": "2026-12-05T01:17:09Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:21"
+      "checked_at": "2026-12-26 16:41:44"
+    },
+    {
+      "owner/repo": "kitblue/FanControlServerApp",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-10-19T17:44:15Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:44"
+    },
+    {
+      "owner/repo": "kitblue/cloudlink-finder",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-10-17T20:25:00Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:44"
+    },
+    {
+      "owner/repo": "kitblue/onesite",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-07T14:45:10Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:44"
     },
     {
       "owner/repo": "latte03/fnos-apps",
@@ -650,7 +446,19 @@
       "structure_note": "ok",
       "pushed_at": "2026-12-10T18:15:27Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
+      "checked_at": "2026-12-26 16:41:44"
+    },
+    {
+      "owner/repo": "leaf8384/fnos-dlna-renderer",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-11-15T03:43:28Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:45"
     },
     {
       "owner/repo": "lianhua/FnDepot",
@@ -660,9 +468,45 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": "2026-12-24T22:27:34Z",
+      "pushed_at": "2026-12-25T22:26:27Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
+      "checked_at": "2026-12-26 16:41:44"
+    },
+    {
+      "owner/repo": "liweisi07/fn-apps",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-10T08:04:03Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:45"
+    },
+    {
+      "owner/repo": "lqyiwwx/feiniu-subtitles-tool",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-08T12:39:11Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:45"
+    },
+    {
+      "owner/repo": "luodaoyi/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-08-11T02:55:21Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:45"
     },
     {
       "owner/repo": "magiccode1412/FnDepot",
@@ -674,7 +518,43 @@
       "structure_note": "ok",
       "pushed_at": "2026-10-12T12:05:39Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:21"
+      "checked_at": "2026-12-26 16:41:44"
+    },
+    {
+      "owner/repo": "maglcal/fnmedia-dl",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-11T05:44:28Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:45"
+    },
+    {
+      "owner/repo": "melchior-voidwolf/ofterm",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-11T10:12:17Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:45"
+    },
+    {
+      "owner/repo": "mingk326/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-26T14:36:41Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:44"
     },
     {
       "owner/repo": "moxyis/FnDepot",
@@ -686,7 +566,7 @@
       "structure_note": "ok",
       "pushed_at": "2026-12-20T17:01:20Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:21"
+      "checked_at": "2026-12-26 16:41:44"
     },
     {
       "owner/repo": "pigstrong9/IMI-LAN",
@@ -694,11 +574,11 @@
       "http_status": 200,
       "probe_path": "main/fnpack.json",
       "reason": "",
-      "structure_ok": false,
-      "structure_note": "GET 拉取内容失败",
-      "pushed_at": "2026-12-25T06:55:16Z",
-      "archived": false,
-      "checked_at": "2026-12-25 17:25:23"
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": null,
+      "archived": null,
+      "checked_at": "2026-12-26 16:41:45"
     },
     {
       "owner/repo": "shuangji66/FnDepot",
@@ -708,9 +588,9 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": "2026-12-25T16:34:23Z",
+      "pushed_at": "2026-12-26T15:37:08Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:21"
+      "checked_at": "2026-12-26 16:41:44"
     },
     {
       "owner/repo": "sinoquan/FnDepot",
@@ -720,9 +600,33 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": "2026-12-24T09:59:47Z",
+      "pushed_at": "2026-12-26T14:18:15Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:23"
+      "checked_at": "2026-12-26 16:41:45"
+    },
+    {
+      "owner/repo": "slepoh/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-13T14:25:51Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:44"
+    },
+    {
+      "owner/repo": "st1341815/EasyNVR-RecordAlert",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": null,
+      "archived": null,
+      "checked_at": "2026-12-26 16:41:45"
     },
     {
       "owner/repo": "tnnevol/fn-os-apps",
@@ -734,7 +638,7 @@
       "structure_note": "ok",
       "pushed_at": "2026-12-25T07:49:44Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:21"
+      "checked_at": "2026-12-26 16:41:44"
     },
     {
       "owner/repo": "tzi-shue/FnDepot",
@@ -744,9 +648,69 @@
       "reason": "",
       "structure_ok": true,
       "structure_note": "ok",
-      "pushed_at": null,
-      "archived": null,
-      "checked_at": "2026-12-25 17:25:23"
+      "pushed_at": "2026-12-15T03:27:02Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:45"
+    },
+    {
+      "owner/repo": "upchr/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-25T10:17:36Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:45"
+    },
+    {
+      "owner/repo": "wangbujiangwude/fndepot-source",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-24T09:12:06Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:44"
+    },
+    {
+      "owner/repo": "xfengyin/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-11-10T06:11:49Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:45"
+    },
+    {
+      "owner/repo": "yoqie/FFFFFFFFNNNN",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-26T09:52:43Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:45"
+    },
+    {
+      "owner/repo": "yuexps/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-25T21:03:05Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:44"
     },
     {
       "owner/repo": "yunchui/fnos-source",
@@ -754,11 +718,35 @@
       "http_status": 200,
       "probe_path": "main/fnpack.json",
       "reason": "",
-      "structure_ok": false,
-      "structure_note": "GET 拉取内容失败",
-      "pushed_at": "2026-12-25T16:46:22Z",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-26T07:29:48Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
+      "checked_at": "2026-12-26 16:41:44"
+    },
+    {
+      "owner/repo": "zcc050/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-12-26T09:18:10Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:44"
+    },
+    {
+      "owner/repo": "zunney/FnDepot",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": "2026-10-24T11:37:34Z",
+      "archived": false,
+      "checked_at": "2026-12-26 16:41:45"
     },
     {
       "owner/repo": "zyp1690/FnDepot",
@@ -770,7 +758,19 @@
       "structure_note": "ok",
       "pushed_at": "2026-11-27T04:03:53Z",
       "archived": false,
-      "checked_at": "2026-12-25 17:25:22"
+      "checked_at": "2026-12-26 16:41:44"
+    },
+    {
+      "owner/repo": "zyp1690/ysplive",
+      "reachable": true,
+      "http_status": 200,
+      "probe_path": "main/fnpack.json",
+      "reason": "",
+      "structure_ok": true,
+      "structure_note": "ok",
+      "pushed_at": null,
+      "archived": null,
+      "checked_at": "2026-12-26 16:41:45"
     }
   ]
 }
