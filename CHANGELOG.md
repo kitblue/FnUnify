@@ -1,3 +1,7 @@
+## 2026-12-30 聚合更新
+- 应用总数: 498 -> 501
+- 新增 3: fnmusic-ext, hindsight, octop-native
+
 ## 2026-12-29 聚合更新
 - 应用总数: 501 -> 498
 - 移除 3: fnmusic-ext, hindsight, octop-native
