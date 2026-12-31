@@ -3,6 +3,7 @@ actual-budget
 adguardhome
 aellus
 alist
+amane
 ani-rss
 appflowy
 arcane
@@ -11,6 +12,7 @@ aria2-next
 astrbot
 audiobookshelf
 auto-bangumi
+backrest
 bazarr
 beszel
 bililive-go
@@ -32,6 +34,7 @@ copyparty
 cowagent
 daidai-panel
 danmu-api
+databasement
 ddns-go
 deepseek-harness
 docsify
@@ -56,10 +59,12 @@ fnos-oidc-bridge
 fntv-plus
 fnvista
 fnysfd
+foldergram
 forgejo
 freshrss
 frigate
 frps
+gancook
 gaps-2
 gitea
 glance
@@ -75,6 +80,7 @@ homeassistant
 homebox
 homepage
 immich
+iosbackup
 it-tools
 jackett
 jellyfin
@@ -108,6 +114,7 @@ metatube
 metube
 miair-next
 mihomo
+mijascope
 miniflux
 mosdns
 motrix
@@ -130,9 +137,11 @@ ntfy
 nvidia-driver
 obsidian
 ofterm
+oh-my-sage
 ollama
 ombi
 open-webui
+openfamily
 openlist
 opensurge
 paperless-ngx
@@ -162,6 +171,7 @@ seafile
 seerr
 sitewatcher
 siyuan
+skysend
 smartdns
 sonarr
 songloft
@@ -179,6 +189,8 @@ tailscale
 tautulli
 tinymediamanager
 transmission
+transmute
+trek
 twitchdropsminer
 uptime-kuma
 vaultwarden
