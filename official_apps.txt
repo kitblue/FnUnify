@@ -2,6 +2,7 @@
 actual-budget
 adguardhome
 aellus
+agent-canvas
 alist
 amane
 ani-rss
@@ -167,6 +168,8 @@ rocketchat
 rustdesk-server
 sabnzbd
 sakurafrp
+sakuramedia
+screencast
 seafile
 seerr
 sitewatcher
