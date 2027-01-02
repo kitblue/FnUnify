@@ -1,3 +1,7 @@
+## 2027-01-02 聚合更新
+- 应用总数: 498 -> 500
+- 新增 2: hindsight, octop-native
+
 ## 2027-01-01 聚合更新
 - 应用总数: 500 -> 498
 - 移除 2: hindsight, octop-native
