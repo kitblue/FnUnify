@@ -107,6 +107,7 @@ mail-archiver
 mattermost
 maxkb
 mealie
+mediary-scout
 medusa
 melody-hub
 memos
@@ -151,6 +152,7 @@ penpot
 photoprism
 picoclaw
 pihole
+pixivbiu
 plex
 pocket-id
 prometheus
@@ -169,6 +171,7 @@ rustdesk-server
 sabnzbd
 sakurafrp
 sakuramedia
+scmax-relay
 screencast
 seafile
 seerr
@@ -179,6 +182,7 @@ smartdns
 sonarr
 songloft
 stirling-pdf
+streamvault
 sub-store
 suggestarr
 suiyan-ledger
